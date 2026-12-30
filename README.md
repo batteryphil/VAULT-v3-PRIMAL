@@ -1,6 +1,6 @@
 # VAULT v3 + PRIMAL + WSP: Discrete Full-Parameter Training, O(1) 100K+ KV Memory, Freestanding C99 Runtime & Direct Weight-Space Uncensoring
 
-[![License: Free for People / 5% Commercial Profit Share](https://img.shields.io/badge/License-Personal%20Free%20%7C%205%25%20Commercial%20Share-blue.svg)](LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Pipeline Guide](https://img.shields.io/badge/Docs-Step--by--Step%20Pipeline%20Guide-2ea44f)](docs/PIPELINE_GUIDE.md)
 [![HF: VAULT-v3-3B-PRIMAL](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-VAULT--v3--3B--PRIMAL-ffc107)](https://huggingface.co/batteryphil/VAULT-v3-3B-PRIMAL)
 [![HF: VAULT-v3-DeepSeek-R1-1.5B-PRIMAL](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-VAULT--v3--DeepSeek--R1--1.5B--PRIMAL-ffc107)](https://huggingface.co/batteryphil/VAULT-v3-DeepSeek-R1-1.5B-PRIMAL)
@@ -14,8 +14,8 @@ Complete reference implementation, freestanding zero-libc C99 engine (`x86_64 AV
 
 ## License Summary ([`LICENSE`](LICENSE) & [`NOTICE`](NOTICE))
 
-- **100% Free for People & Non-Commercial Use (`0%` Royalty):** Free for all natural persons (individuals, students, hobbyists, independent researchers), universities, and registered non-profit organizations for personal, educational, academic, and non-commercial use.
-- **Companies & Commercial Use (`5%` Profit Share):** For-profit companies, corporations, and commercial deployments are granted a commercial license (including closed-source products, APIs, SaaS, and embedded/edge hardware) conditioned upon sharing **five percent (`5%`) of Attributable Net Profit** with **Philip Bartsch (`@batteryphil`)** (with a `$10,000 USD` annual de minimis small-business exemption, 60-day internal R&D evaluation grace period, and optional flat-fee enterprise buyouts). See [`LICENSE`](LICENSE) for full terms and [`NOTICE`](NOTICE) for upstream base-weight attributions (`MIT` for `DeepSeek-R1-Distill-Qwen-1.5B`; `Qwen Research License` for `Qwen2.5-3B` weights).
+- **100% Free & Open Source ([Apache License 2.0](LICENSE)):** All original VAULT v3, PRIMAL v3.1, V3_P4_0/VLT3 codecs, C99 runtime, and WSP code in this repository are **Apache License 2.0** — completely free for personal, academic, research, and commercial use with zero royalties. Companion quantization & kernel stack: [`github.com/batteryphil/PRIME-Quant`](https://github.com/batteryphil/PRIME-Quant).
+- **Upstream Base Weights:** See [`NOTICE`](NOTICE) for upstream base-weight attributions (`MIT` for `DeepSeek-R1-Distill-Qwen-1.5B`; `Qwen Research License` for `Qwen2.5-3B` weights).
 
 ---
 
@@ -209,6 +209,6 @@ Evaluated across **12 held-out spoken prompts** (`0` overlap with calibration pr
 
 ---
 
-## Citation & Commercial Licensing Contact
+## Citation & License
 - **Author:** Philip Bartsch (`@batteryphil` — https://github.com/batteryphil)
-- **Commercial 5% Profit-Share Registration / Enterprise Buyouts:** Open an issue titled `[Commercial 5% License Registration]` on this repository or contact `@batteryphil` via GitHub.
+- **License:** [Apache License 2.0](LICENSE) — 100% free & open source for everyone.
